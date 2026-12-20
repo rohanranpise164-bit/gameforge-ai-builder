@@ -25,7 +25,8 @@ The supplied HTML was treated as a visual and feature reference. Its embedded en
 The GitHub Pages build is a static frontend; Render runs the Next.js API so the OpenRouter key remains server-side.
 
 1. In Render, create a new **Blueprint** from this repository and set `OPENROUTER_API_KEY` when prompted. The included `render.yaml` configures the `https://gameforge-ai-builder.onrender.com` API and restricts browser requests to this GitHub Pages origin.
-2. Push to `main`. The **Deploy GitHub Pages** workflow exports the static site to `out` and publishes it at https://rohanranpise164-bit.github.io/gameforge-ai-builder/.
-3. If Render assigns a different service URL, update `NEXT_PUBLIC_AGENT_API_URL` in `.github/workflows/deploy-pages.yml` and the `ALLOWED_ORIGINS` value in `render.yaml`, then push again.
+2. In GitHub, open **Settings → Pages**, select **GitHub Actions** as the build and deployment source, and save.
+3. In **Actions → Deploy GitHub Pages**, choose **Run workflow**. The workflow exports the static site to `out` and publishes it at https://rohanranpise164-bit.github.io/gameforge-ai-builder/.
+4. If Render assigns a different service URL, update `NEXT_PUBLIC_AGENT_API_URL` in `.github/workflows/deploy-pages.yml` and the `ALLOWED_ORIGINS` value in `render.yaml`, then push again.
 
 The first Pages deployment may require enabling **Settings → Pages → Build and deployment → GitHub Actions** in the repository. The frontend is served at the project path `/gameforge-ai-builder/`.
